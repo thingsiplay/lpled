@@ -1,0 +1,37 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "base_content_directory": "?V",
+  "label_display_mode": 2,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 2,
+  "items": [
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/F-Zero (USA).sfc",
+      "label": "[1] F-Zero (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "AA0E31DE|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/fds/fds_nointro/All Night Nippon Super Mario Bros. (Japan) (Promo).fds",
+      "label": "All Night Nippon Super Mario Bros. (Japan) (Promo)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "43E7FE95|crc",
+      "db_name": "Nintendo - Family Computer Disk System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/neogeo/neogeo_neo/2020bb.neo",
+      "label": "2020 Super Baseball (set 1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "8041AD52|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    }
+  ]
+}

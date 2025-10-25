@@ -1,0 +1,76 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "label_display_mode": 2,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 1,
+  "items": [
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/F-Zero (USA).sfc",
+      "label": "[1] F-Zero (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "AA0E31DE|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/F-Zero Deluxe (USA) (MSU1) [Hack by Conn & Cubear v11] [Hack by Guy Perfect & PowerPanda & Porthor v1.0]/F-Zero Deluxe (USA) (MSU1).sfc",
+      "label": "[2] F-Zero Deluxe (USA) (MSU1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - MSU1.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_nointro/F-Zero X (USA).z64",
+      "label": "[3] F-Zero X (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "0B561FBA|crc",
+      "db_name": "Nintendo - Nintendo 64.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_translations/F-Zero X - Expansion Kit (Japan) (64DD) [Hack by Zoinkity v2] [T-En by LuigiBlood v2].z64",
+      "label": "[4] F-Zero X - Expansion Kit (Japan) (64DD) [Hack by Zoinkity v2] [T-En by LuigiBlood v2]",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo 64 - Translations.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_nointro/F-Zero - Maximum Velocity (USA, Europe).gba",
+      "label": "[5] F-Zero - Maximum Velocity (USA, Europe)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "BD5E9798|crc",
+      "db_name": "Nintendo - Game Boy Advance.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gamecube/gamecube_games/F-Zero GX (USA).rvz",
+      "label": "[6] F-Zero GX (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/dolphin_libretro.so",
+      "core_name": "Nintendo - GameCube / Wii (Dolphin)",
+      "crc32": "DL-DOL-GFZE-USA|serial",
+      "db_name": "Nintendo - GameCube.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_nointro/F-Zero - GP Legend (USA).gba",
+      "label": "[7] F-Zero - GP Legend (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "781AAB58|crc",
+      "db_name": "Nintendo - Game Boy Advance.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_translations/F-Zero - Climax (Japan) [T-En by F-Zero Climax Translation Project Team v1.1].gba",
+      "label": "[8] F-Zero - Climax (Japan) [T-En by F-Zero Climax Translation Project Team v1.1]",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Game Boy Advance - Translations.lpl"
+    }
+  ]
+}

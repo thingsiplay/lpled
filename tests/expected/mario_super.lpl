@@ -1,0 +1,37 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "base_content_directory": "?V",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 0,
+  "items": [
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Super Mario All-Stars (USA).sfc",
+      "label": "Super Mario All-Stars (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "925637C7|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_mods/Super Mario Bros_Maker v2024-08-18.sfc",
+      "label": "Super Mario Bros_Maker v2024-08-18",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - Mods.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_mods_nes_conversion/Super Mario Bros_SNES Maker by infidelity 2024-08-17.sfc",
+      "label": "Super Mario Bros_SNES Maker by infidelity 2024-08-17",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - Mods.lpl"
+    }
+  ]
+}

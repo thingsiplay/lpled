@@ -1,0 +1,14 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LPL Editor HTML template</title>
+</head>
+<body>
+    <p>Total: {total}</p>
+    <ul>{items}
+        <li>{label}</li>{/items}
+    </ul>
+</body>
+</html>
+

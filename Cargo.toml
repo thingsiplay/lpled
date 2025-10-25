@@ -1,0 +1,45 @@
+[package]
+name = "lpled"
+version = "0.1.0"
+edition = "2024"
+authors = ["Tuncay D <mamehiscore@aol.com>"]
+description = "LPL Editor - RetroArch playlist filter and stream editor"
+repository = "https://github.com/thingsiplay/lpled/"
+readme = "README.md"
+license-file = "LICENSE"
+keywords = ["retroarch", "libretro", "emulation", "json", "playlist"]
+categories = ["command-line-utilities", "emulators"]
+publish = false
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+colored_json = "5.0"
+is_printable = "0.1"
+json_value_merge = "2.0"
+nucleo-picker = "0.9"
+regex = "1.12"
+serde_json = { version = "1.0", features = ["preserve_order"] }
+shellexpand = "3.1"
+tempfile = "3.23"
+tinytemplate = "1.2"
+
+[profile.dev]
+debug = false
+
+[profile.release]
+opt-level = 3
+debug = false
+#split-debuginfo = '...' # Platform-specific.
+strip = "symbols"        # "none"
+debug-assertions = false
+overflow-checks = false
+lto = true               # false
+panic = "abort"          # "unwind"
+incremental = false
+codegen-units = 1        # 16
+rpath = false
+
+# Enable static linking (prevents dependency issues without DLL)
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "link-arg=-static-libgcc"]

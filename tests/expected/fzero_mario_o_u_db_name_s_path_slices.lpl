@@ -1,0 +1,58 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 2,
+  "base_content_directory": "?V",
+  "items": [
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_translations/F-Zero - Climax (Japan) [T-En by F-Zero Climax Translation Project Team v1.1].gba",
+      "label": "[8] F-Zero - Climax (Japan) [T-En by F-Zero Climax Translation Project Team v1.1]",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Game Boy Advance - Translations.lpl",
+      "origin": "/home/tuncay/Projects/lpled/lpled/tests/data/fzero.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gbc/gbc_homebrew/Super Mario Bros Mini v2.0.8.gbc",
+      "label": "Super Mario Bros Mini v2.0.8",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Game Boy Color.lpl",
+      "origin": "/home/tuncay/Projects/lpled/lpled/tests/data/mario.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/mame/dokidoki.zip",
+      "label": "Doki Doki Penguin Land",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mame_libretro.so",
+      "core_name": "Arcade (MAME)",
+      "crc32": "00000000|crc",
+      "db_name": "MAME.lpl",
+      "origin": "/home/tuncay/Projects/lpled/lpled/tests/data/mario.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n3ds/n3ds_games/Ultimate NES Remix (USA) (En,Fr,Es).3ds",
+      "label": "Ultimate NES Remix (USA) (En,Fr,Es)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/citra_libretro.so",
+      "core_name": "Nintendo - 3DS (Citra)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo 3DS.lpl",
+      "origin": "/home/tuncay/Projects/lpled/lpled/tests/data/mario.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/c64/c64_tosec_crt/Super Mario Bros 64 v1.2 (2019-12-30)(Zeropaige).crt",
+      "label": "Super Mario Bros 64 v1.2 (2019-12-30)(Zeropaige)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/vice_x64sc_libretro.so",
+      "core_name": "Commodore - C64 (VICE x64sc, accurate)",
+      "crc32": "00000000|crc",
+      "db_name": "Commodore - 64.lpl",
+      "origin": "/home/tuncay/Projects/lpled/lpled/tests/data/mario.lpl"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+Super Mario All-Stars 
+	Nintendo - SNES / SFC (bsnes-jg)
+
+Super Mario Bros 64 v1.2 
+	Commodore - C64 (VICE x64sc, accurate)
+
+Super Mario Bros Mini v2.0.8
+	Nintendo - Game Boy / Color (SameBoy)
+
+Super Mario Bros.  
+	Nintendo - Game Boy Advance (mGBA)
+
+Super Mario Bros. Deluxe  
+	Nintendo - Game Boy / Color (SameBoy)
+
+Super Mario Bros_Maker v2024-08-18
+	Nintendo - SNES / SFC (bsnes-jg)
+
+Super Mario Bros_SNES Maker by infidelity 2024-08-17
+	Nintendo - SNES / SFC (bsnes-jg)
+
+Super Mario Bros_Super Mario Bros. Special X1 for NES vB20120716
+	Nintendo - NES / Famicom (Mesen)
+
+Super Mario Bros_Two Players Hack v1.0
+	Nintendo - NES / Famicom (Mesen)
+
+Super Mario Brothers Special 
+	NEC - PC-8000 / PC-8800 series (QUASI88)
+
+Samurai Shodown / Samurai Spirits 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown / Samurai Spirits 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown II _ Shin Samurai Spirits - Haohmaru jigokuhen 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown III / Samurai Spirits - Zankurou Musouken 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown III / Samurai Spirits - Zankurou Musouken 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown V / Samurai Spirits Zero 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown V / Samurai Spirits Zero 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown V / Samurai Spirits Zero 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown V _ Samurai Spirits Zero  
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown V Special / Samurai Spirits Zero Special 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown V Special _ Samurai Spirits Zero Special  
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Samurai Shodown V Special _ Samurai Spirits Zero Special  
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Saulabi Spirits / Jin Saulabi Tu Hon 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Saulabi Spirits / Jin Saulabi Tu Hon 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Savage Reign / Fu'un Mokushiroku - Kakutou Sousei
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Sengoku / Sengoku Denshou 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Sengoku / Sengoku Denshou 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Sengoku 2 / Sengoku Denshou 2
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Sengoku 3 / Sengoku Densho 2001 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Sengoku 3 / Sengoku Densho 2001 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Shock Troopers 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Shock Troopers 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Shock Troopers - 2nd Squad
+	SNK - Neo Geo AES/MVS (Geolith)
+
+SNK vs. Capcom - SVC Chaos 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+SNK vs. Capcom - SVC Chaos 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+SNK vs. Capcom - SVC Chaos Plus  
+	SNK - Neo Geo AES/MVS (Geolith)
+
+SNK vs. Capcom - SVC Chaos Plus  
+	SNK - Neo Geo AES/MVS (Geolith)
+
+SNK vs. Capcom - SVC Chaos Super Plus 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Soccer Brawl 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Soccer Brawl 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Spin Master / Miracle Adventure
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Stakes Winner 2
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Stakes Winner _ Stakes Winner - GI kinzen seiha e no michi
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Street Hoop _ Street Slam _ Dunk Dream  
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Strikers 1945 Plus
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Super Bubble Pop 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Super Dodge Ball / Kunio no Nekketsu Toukyuu Densetsu
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Super Sidekicks / Tokuten Ou
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Super Sidekicks 2 - The World Championship _ Tokuten Ou 2 - real fight football 
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Super Sidekicks 3 - The Next Glory _ Tokuten Ou 3 - eikou e no michi
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Syougi No Tatsujin - Master of Syougi
+	SNK - Neo Geo AES/MVS (Geolith)
+
+Total: 304

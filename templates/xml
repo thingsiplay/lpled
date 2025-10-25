@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<RetroArchPlaylist>
+    <version>{version}</version>
+    <default_core_path>{default_core_path}</default_core_path>
+    <default_core_name>{default_core_name}</default_core_name>
+    <label_display_mode>{label_display_mode}</label_display_mode>
+    <right_thumbnail_mode>{right_thumbnail_mode}</right_thumbnail_mode>
+    <left_thumbnail_mode>{left_thumbnail_mode}</left_thumbnail_mode>
+    <sort_mode>{sort_mode}</sort_mode>
+    <items>
+{items}
+        <item>
+            <path>{path}</path>
+            <label>{label}</label>
+            <core_path>{core_path>}</core_path>
+            <core_name>{core_name}</core_name>
+            <crc32>{crc32}</crc32>
+            <db_name>{db_name}</db_name>
+        </item>
+{/items}
+    </items>
+</RetroArchPlaylist>

@@ -1,0 +1,12 @@
+Collection
+
+default_core_path = {default_core_path}
+{items}
+
+{pos}/{count} {label}
+\tROM = {path}
+\tCORE = {core_name}
+\tPLAYLIST = {origin}
+{/items}
+
+total = {total}

@@ -1,0 +1,157 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "base_content_directory": "?V",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 0,
+  "items": [
+    {
+      "path": "/home/tuncay/Emulation/Roms/fds/fds_nointro/All Night Nippon Super Mario Bros. (Japan) (Promo).fds",
+      "label": "All Night Nippon Super Mario Bros. (Japan) (Promo)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "43E7FE95|crc",
+      "db_name": "Nintendo - Family Computer Disk System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_nointro/Classic NES Series - Super Mario Bros. (USA, Europe).gba",
+      "label": "Classic NES Series - Super Mario Bros. (USA, Europe)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "F7129225|crc",
+      "db_name": "Nintendo - Game Boy Advance.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/mame/dokidoki.zip",
+      "label": "Doki Doki Penguin Land",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mame_libretro.so",
+      "core_name": "Arcade (MAME)",
+      "crc32": "00000000|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_fbneo/dkong.zip",
+      "label": "Donkey Kong (US set 1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/fbneo_libretro.so",
+      "core_name": "Arcade (FinalBurn Neo)",
+      "crc32": "00000000|crc",
+      "db_name": "FBNeo - Arcade Games.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_nointro/Nintendo World Championships 1990 (USA) (Competition Cart).nes",
+      "label": "Nintendo World Championships 1990 (USA) (Competition Cart)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "B4EA61FB|crc",
+      "db_name": "Nintendo - Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Super Mario All-Stars (USA).sfc",
+      "label": "Super Mario All-Stars (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "925637C7|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/c64/c64_tosec_crt/Super Mario Bros 64 v1.2 (2019-12-30)(Zeropaige).crt",
+      "label": "Super Mario Bros 64 v1.2 (2019-12-30)(Zeropaige)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/vice_x64sc_libretro.so",
+      "core_name": "Commodore - C64 (VICE x64sc, accurate)",
+      "crc32": "00000000|crc",
+      "db_name": "Commodore - 64.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gbc/gbc_homebrew/Super Mario Bros Mini v2.0.8.gbc",
+      "label": "Super Mario Bros Mini v2.0.8",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Game Boy Color.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_nointro/Super Mario Bros. (Japan) (Hot Mario Campaign).gba",
+      "label": "Super Mario Bros. (Japan) (Hot Mario Campaign)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "E4628D75|crc",
+      "db_name": "Nintendo - Game Boy Advance.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gbc/gbc_nointro/Super Mario Bros. Deluxe (USA, Europe) (Rev 1).gbc",
+      "label": "Super Mario Bros. Deluxe (USA, Europe) (Rev 1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "90AB047B|crc",
+      "db_name": "Nintendo - Game Boy Color.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_mods/Super Mario Bros_Maker v2024-08-18.sfc",
+      "label": "Super Mario Bros_Maker v2024-08-18",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - Mods.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_mods_nes_conversion/Super Mario Bros_SNES Maker by infidelity 2024-08-17.sfc",
+      "label": "Super Mario Bros_SNES Maker by infidelity 2024-08-17",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - Mods.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_mods/Super Mario Bros_Super Mario Bros. Special X1 for NES vB20120716.nes",
+      "label": "Super Mario Bros_Super Mario Bros. Special X1 for NES vB20120716",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo Entertainment System - Mods.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_mods/Super Mario Bros_Two Players Hack v1.0.nes",
+      "label": "Super Mario Bros_Two Players Hack v1.0",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo Entertainment System - Mods.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/pc88/pc88_tosec_d88/Super Mario Brothers Special (1985)(Hudson).d88",
+      "label": "Super Mario Brothers Special (Hudson)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/quasi88_libretro.so",
+      "core_name": "NEC - PC-8000 / PC-8800 series (QUASI88)",
+      "crc32": "90A2072D|crc",
+      "db_name": "NEC - PC-8001 - PC-8801.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n3ds/n3ds_games/Ultimate NES Remix (USA) (En,Fr,Es).3ds",
+      "label": "Ultimate NES Remix (USA) (En,Fr,Es)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/citra_libretro.so",
+      "core_name": "Nintendo - 3DS (Citra)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo 3DS.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_mame/suprmrio.zip",
+      "label": "Vs. Super Mario Bros. (set SM4-4 E)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mame_libretro.so",
+      "core_name": "Arcade (MAME)",
+      "crc32": "00000000|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/fds/fds_nointro/Yume Koujou - Doki Doki Panic (Japan) (DV 1).fds",
+      "label": "Yume Koujou - Doki Doki Panic (Japan) (DV 1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "4D44FC43|crc",
+      "db_name": "Nintendo - Family Computer Disk System.lpl"
+    }
+  ]
+}

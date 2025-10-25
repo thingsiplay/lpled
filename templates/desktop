@@ -1,0 +1,18 @@
+{items}
+
+[Desktop Entry]
+Categories=Game;
+Comment={label} / {core_name}
+Exec=retroarch -L '{core_path}' '{path}'
+GenericName=
+Icon=/usr/share/icons/breeze/devices/64/input-gamepad.svg
+MimeType=
+Name=RetroArch: {label}
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
+{/items}

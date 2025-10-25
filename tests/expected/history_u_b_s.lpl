@@ -1,0 +1,77 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "base_content_directory": "/home/tuncay/Emulation/Roms",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 2,
+  "items": [
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/GQ-REV2-1.2-U.z64",
+      "label": "GQ-REV2-1.2-U",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Mario Kart 64_Amped Up v2.9A.z64",
+      "label": "Mario Kart 64_Amped Up v2.9A",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Perfect Dark_Unlock Everything v1.0.z64",
+      "label": "Perfect Dark_Unlock Everything v1.0",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo 64 - Mods.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Super Mario 64_Uranium Mario 64 v1.1.z64",
+      "label": "Super Mario 64_Uranium Mario 64 v1.1",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Super Mario 64_Uranium Mario 64 v1.1.z64",
+      "label": "Super Mario 64_Uranium Mario 64 v1.1",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/Final Fantasy IV - Ultima (USA) (Rev 1) (MSU1) [Hack by Kurrono v3] [Hack by 8-bit fan v2022 r25c] [FastROM hack by Kandowontu v1.1] [n]/Final Fantasy IV - Ultima (USA) (Rev 1) (MSU1) [n].sfc",
+      "label": "Final Fantasy IV - Ultima (USA) (Rev 1) (MSU1) [n]",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "00000000|crc",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Uniracers (USA).sfc",
+      "label": "Uniracers (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_mods/Breath of Fire 4_Uncensored v1.12a.chd",
+      "label": "Breath of Fire 4_Uncensored v1.12a",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "00000000|crc",
+      "db_name": ""
+    }
+  ]
+}

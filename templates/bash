@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+{items}
+
+## {label}
+retroarch -L '{core_path}' '{path}'
+{/items}

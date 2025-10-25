@@ -1,0 +1,100 @@
+{
+  "version": "1.5",
+  "default_core_path": "/home/tuncay/.config/retroarch/cores/geolith_libretro.so",
+  "default_core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 0,
+  "items": [
+    {
+      "path": "/home/user/roms/neogeo/aof3.neo",
+      "label": "Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "46B7EAC3|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/kabukikl.neo",
+      "label": "Far East of Eden - Kabuki Klash _ Tengai Makyou - Shin Den",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "E5C7C02F|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/garouha.neo",
+      "label": "Garou - Mark of the Wolves (NGH-2530)",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "9F96E440|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/matrim.neo",
+      "label": "Matrimelee _ Shin Gouketsuji Ichizoku Toukon (NGM-2660) (NGH-2660)",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "B09A3C96|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/rbffspec.neo",
+      "label": "Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "60F8FCF8|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/samshoh.neo",
+      "label": "Samurai Shodown / Samurai Spirits (NGH-045)",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "20519852|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/samsho4.neo",
+      "label": "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin (NGM-222)(NGH-222)",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "D6D86CD8|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/kof98h.neo",
+      "label": "The King of Fighters '98 - The Slugfest _ King of Fighters '98 - dream match never ends (NGH-2420)",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "B5ADD56B|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/kof99h.neo",
+      "label": "The King of Fighters '99 - Millennium Battle (NGH-2510)",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "7068D605|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/lastbld2.neo",
+      "label": "The Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi (NGM-2430)(NGH-2430)",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "315305EE|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    },
+    {
+      "path": "/home/user/roms/neogeo/wakuwak7.neo",
+      "label": "Waku Waku 7",
+      "core_path": "/home/user/.config/retroarch/cores/geolith_libretro.so",
+      "core_name": "SNK - Neo Geo AES/MVS (Geolith)",
+      "crc32": "81B7AD16|crc",
+      "db_name": "SNK - Neo Geo.lpl"
+    }
+  ]
+}

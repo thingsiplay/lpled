@@ -1,0 +1,11 @@
+{items}
+
+[{pos}]
+path = {path}
+label = {label}
+core_path = {core_path}
+core_name = {core_name}
+crc32 = {crc32}
+db_name = {db_name}
+origin = {origin}
+{/items}

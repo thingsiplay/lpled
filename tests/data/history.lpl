@@ -1,0 +1,1613 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "base_content_directory": "/home/tuncay/Emulation/Roms",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "thumbnail_match_mode": 0,
+  "sort_mode": 2,
+  "items": [
+    {
+      "path": "/home/tuncay/Emulation/Roms/fds/fds_nointro/All Night Nippon Super Mario Bros. (Japan) (Promo).fds",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/Paprium (2025-07-06).md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Uniracers (USA).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/atarist/atarist_tosec_stx/Airball (1987)(Microdeal).stx",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/hatari_libretro.so",
+      "core_name": "Atari - ST/STE/TT/Falcon (Hatari)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_nointro/Conker's Bad Fur Day (USA).z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_stv/cotton2.zip",
+      "label": "Cotton 2 (JUET 970902 V1.000)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/kronos_libretro.so",
+      "core_name": "Sega - Saturn/ST-V (Kronos)",
+      "crc32": "9E20EDA6|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gbc/gbc_mods_gb_conversion/Super Mario Land_DX v2.0.gbc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/media/Emulation/Emulation/Roms/gbc/gbc_homebrew_itchio/super gran.gbc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_nointro/AeroGauge (USA).z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario 64_Mario Builder 64 v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/ps2/ps2_games/Grand Theft Auto - San Andreas (USA) (v1.03).chd",
+      "label": "Grand Theft Auto - San Andreas (USA) (v1.03)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/pcsx2_libretro.so",
+      "core_name": "Sony - PlayStation 2 (LRPS2)",
+      "crc32": "00000000|crc",
+      "db_name": "Sony - PlayStation 2.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/ps2/ps2_games/Grand Theft Auto - San Andreas (USA) (v3.00).chd",
+      "label": "Grand Theft Auto - San Andreas (USA) (v3.00)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/pcsx2_libretro.so",
+      "core_name": "Sony - PlayStation 2 (LRPS2)",
+      "crc32": "00000000|crc",
+      "db_name": "Sony - PlayStation 2.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/F-Zero (USA).sfc",
+      "label": "F-Zero (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_stv/ffrevng10.zip",
+      "label": "Final Fight Revenge (JUET 990714 V1.000)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/kronos_libretro.so",
+      "core_name": "Sega - Saturn/ST-V (Kronos)",
+      "crc32": "CC0F7AC4|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_stv/astrass.zip",
+      "label": "Astra SuperStars (J 980514 V1.002)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/kronos_libretro.so",
+      "core_name": "Sega - Saturn/ST-V (Kronos)",
+      "crc32": "F81342BC|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_nointro/Pokemon Puzzle League (USA).z64",
+      "label": "Pokemon Puzzle League (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo 64.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/megadrive/megadrive_nointro/Contra - Hard Corps (USA, Korea) (En).md",
+      "label": "[007] Contra - Hard Corps (USA, Korea) (En)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "C579F45E|crc",
+      "db_name": "Sega - Mega Drive - Genesis.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/megadrive/megadrive_nointro/Aladdin (USA).md",
+      "label": "Aladdin (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "ED427EA9|crc",
+      "db_name": "Sega - Mega Drive - Genesis.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/Excitebike - Bunbun Mario Battle - Stadium 1 (Japan) (6-29) (SoundLink).bs",
+      "label": "Excitebike - Bunbun Mario Battle - Stadium 1 (Japan) (6-29) (SoundLink)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "1EB48F3C|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/Dr. Mario BS (Japan) (6-3).bs",
+      "label": "Dr. Mario BS (Japan) (6-3)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "597BAE1D|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/Dr. Mario BS (Japan) (3-3).bs",
+      "label": "Dr. Mario BS (Japan) (3-3)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "B5E1F82E|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario 64_The Patchmaker's Workshop v1.0.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario World_New Super Mario World (+dkcr_statusbar) v9.9.sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario World_New Super Mario World v9.9.sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/megadrive_mods/Super Street Fighter 2_Bishoujo SSF2 GlamorQueen (+CPS1Sounds +HiScoreSRAM +NoAirSpecials) v2.9A.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/snes_mods/Terranigma_Redux (Complete) v1.5.sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/ps2/ps2_translations/Racing Battle - C1 Grand Prix (Japan) [T-En by igorciz777 v8.1].chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/pcsx2_libretro.so",
+      "core_name": "Sony - PlayStation 2 (LRPS2)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Zelda OoT_Arwing Joystick Movement Hack v2018-10-08.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Zelda OoT_Arwing Joystick Movement Hack v2018-10-08.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Zelda OoT_Demons Quest vFinal9001.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario 64_Jolly Roger Reimagined v1.02.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario 64_Blooming Blossoms v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario 64_BAZR v1.0.3.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/msx2/msx2_nointro/Dragon Buster (Japan).rom",
+      "label": "Dragon Buster (Japan)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bluemsx_libretro.so",
+      "core_name": "MSX/SVI/ColecoVision/SG-1000 (blueMSX)",
+      "crc32": "49252882|crc",
+      "db_name": "Microsoft - MSX2.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/atari5200/atari5200_nointro/Beamrider (USA).a52",
+      "label": "Beamrider (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/atari800_libretro.so",
+      "core_name": "Atari - 400/800/600XL/800XL/130XE/5200 (Atari800)",
+      "crc32": "9BAE58DC|crc",
+      "db_name": "Atari - 5200.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/Super Metroid (Japan, USA) (MSU1) [Hack by ShadowOne333 v1.5]/Super Metroid (Japan, USA) (MSU1).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/Super Metroid (Japan, USA) (MSU1) [Hack by DarkShock & Cubear v2]/Super Metroid (Japan, USA) (MSU1).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/Final Fantasy IV - Ultima (USA) (Rev 1) (MSU1) [Hack by Kurrono v3] [Hack by 8-bit fan v2022 r25c] [FastROM hack by Kandowontu v1.1] [n]/Final Fantasy IV - Ultima (USA) (Rev 1) (MSU1) [n].sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Bonkers (USA).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/pcenginecd/pcenginecd_redump/Avenger (Japan).chd",
+      "label": "Avenger (Japan)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_pce_libretro.so",
+      "core_name": "NEC - PC Engine / SuperGrafx / CD (Beetle PCE)",
+      "crc32": "2D4F47BB|crc",
+      "db_name": "NEC - PC Engine CD - TurboGrafx-CD.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/pcenginecd/pcenginecd_redump/Bomberman - Panic Bomber (Japan) (FAAT).chd",
+      "label": "Bomberman - Panic Bomber (Japan) (FABT)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_pce_libretro.so",
+      "core_name": "NEC - PC Engine / SuperGrafx / CD (Beetle PCE)",
+      "crc32": "E214DD99|crc",
+      "db_name": "NEC - PC Engine CD - TurboGrafx-CD.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/pcenginecd/pcenginecd_redump/Down Load 2 (Japan).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_pce_libretro.so",
+      "core_name": "NEC - PC Engine / SuperGrafx / CD (Beetle PCE)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/pcenginecd/pcenginecd_redump/Fantastic Night Dreams - Cotton (USA).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_pce_libretro.so",
+      "core_name": "NEC - PC Engine / SuperGrafx / CD (Beetle PCE)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gbc/gbc_homebrew/What if Outrun (Demo) by Rocketshp Park v2025-05-19.gbc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_translations/Dezaemon 3D (J) [T-En by Zoinkity, Whowasphone404 v1.0].z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gbc/gbc_mods_gb_conversion/Pokemon Red_RGB Character Selection Color and More v3.2.gbc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/megadrive/megadrive_homebrew/Metal Gear - MegaDrive Port (TTE26) v2025-05-14.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Master of Time Revisited v1.4.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_nointro/Aladdin (Europe).nes",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_nointro/Abadox (Japan).nes",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_hd/Contra Force (USA).nes",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_hd/Castlevania (USA) (Rev 1).nes",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/Legend of Zelda, The - A Link to the Past (USA) (MSU1) [Hack by Conn & Qwertymodo & ShadowOne333 & Translation Quest v10.2.3] [Relocalized]/Legend of Zelda, The - A Link to the Past (USA) (MSU1).sfc",
+      "label": "Legend of Zelda, The - A Link to the Past (USA) (MSU1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - MSU1.lpl.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/Legend of Zelda, The - A Link to the Past DX (USA) (MSU1) [Hack by Conn & Qwertymodo & ShadowOne333 v10.1] [n]/Legend of Zelda, The - A Link to the Past DX (USA) (MSU1) [n].sfc",
+      "label": "Legend of Zelda, The - A Link to the Past DX (USA) (MSU1) [n]",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - MSU1.lpl.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/Legend of Zelda, The - A Link to the Past Deluxe (USA) (MSU1) [Hack by Conn & Puzzledude v20211203]/Legend of Zelda, The - A Link to the Past Deluxe (USA) (MSU1).sfc",
+      "label": "Legend of Zelda, The - A Link to the Past Deluxe (USA) (MSU1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - MSU1.lpl.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/nes/nes_nointro/Zelda II - The Adventure of Link (Europe) (Rev 2) (Virtual Console).nes",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_sgb/Donkey Kong (World) (Rev 1) (SGB Enhanced).gb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen-s_libretro.so",
+      "core_name": "Nintendo - SNES / SFC / Game Boy / Color (Mesen-S)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/megadrive/megadrive_mods/Zombies_Wide Mode v1.0.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_nointro/F-Zero - GP Legend (USA).gba",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_nointro/10-Pin Bowling (USA) (Proto).gb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_nointro/Super Mario Land (World).gb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/Internet Archive/Unknown/FamiNES Archive [v3.52c] NES Famicom Roms (v.3.53 Update)/fami-nes-v-3.52b/Games/Hacks- Captain Tsubasa II/Captain Tsubasa Vol. II [H+ Captain Tsubasa II][Unknown][a.4].nes",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen_libretro.so",
+      "core_name": "Nintendo - NES / Famicom (Mesen)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gbc/gbc_sgb/Elie no Atelier GB (Japan) (SGB Enhanced) (GB Compatible).gbc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_sgb/Alfred Chicken (Japan) (SGB Enhanced).gb",
+      "label": "Alfred Chicken (Japan) (SGB Enhanced)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Game Boy.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_sgb/Donkey Kong (World) (Rev 1) (SGB Enhanced).gb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_sgb/Donkey Kong (World) (Rev 1) (SGB Enhanced).sgb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen-s_libretro.so",
+      "core_name": "Nintendo - SNES / SFC / Game Boy / Color (Mesen-S)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_sgb/Bomberman GB 3 (Japan) (SGB Enhanced).gb",
+      "label": "Bomberman GB 3 (Japan) (SGB Enhanced)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen-s_libretro.so",
+      "core_name": "Nintendo - SNES / SFC / Game Boy / Color (Mesen-S)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Game Boy.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_sgb/Aladdin (USA) (SGB Enhanced).gb",
+      "label": "Aladdin (USA) (SGB Enhanced)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mesen-s_libretro.so",
+      "core_name": "Nintendo - SNES / SFC / Game Boy / Color (Mesen-S)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Game Boy.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_sgb/Donkey Kong (World) (Rev 1) (SGB Enhanced).gb",
+      "label": "Donkey Kong (World) (Rev 1) (SGB Enhanced)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Game Boy.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_nointro/Donkey Kong (World) (Rev 1) (SGB Enhanced).gb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/dreamcast/dreamcast_games/Dead or Alive 2 (USA).chd",
+      "label": "Dead or Alive 2 (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/flycast_libretro.so",
+      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
+      "crc32": "T-3601N|serial",
+      "db_name": "Sega - Dreamcast.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/dreamcast/dreamcast_games/Bangai-O (USA).chd",
+      "label": "Bangai-O (USA)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/flycast_libretro.so",
+      "core_name": "Sega - Dreamcast/Naomi (Flycast)",
+      "crc32": "T-40217N|serial",
+      "db_name": "Sega - Dreamcast.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/snes_mods/Dragon Quest 3 (J) [T-En by DQ Translations v1.1 + T-En by Rod Merida v1.0c]_Alternate and Bugfix v2.0.sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Dragon Quest 3 (J) [T-En by DQ Translations v1.1 + T-En by Rod Merida v1.0c]_Alternate and Bugfix v2.0.sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Dragon Quest 3 (J) [T-En by DQ Translations v1.1 + T-En by Rod Merida v1.0c].sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/saturn/saturn_games/3D Lemmings (Europe).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_saturn_libretro.so",
+      "core_name": "Sega - Saturn (Beetle Saturn)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/mastersystem/mastersystem_nointro/Ashura (Japan).sms",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/smsplus_libretro.so",
+      "core_name": "Sega - MS/GG (SMS Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gba/gba_nointro/007 - NightFire (USA, Europe) (En,Fr,De).gba",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mgba_libretro.so",
+      "core_name": "Nintendo - Game Boy Advance (mGBA)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/ActRaiser.sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/ActRaiser (USA).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_nointro/A-mazing Tater (USA).gb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Aaahh!!! Real Monsters (USA).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Accele Brid (Japan).sfc",
+      "label": "Accele Brid (Japan)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "4A736C38|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/saturn/saturn_games/Radiant Silvergun (Japan).chd",
+      "label": "Radiant Silvergun (Japan)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_saturn_libretro.so",
+      "core_name": "Sega - Saturn (Beetle Saturn)",
+      "crc32": "T-32902G|serial",
+      "db_name": "Sega - Saturn.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_stv/rsgun.zip",
+      "label": "Radiant Silvergun (JUET 980523 V1.000)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/kronos_libretro.so",
+      "core_name": "Sega - Saturn/ST-V (Kronos)",
+      "crc32": "AA8B56BA|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_stv/gaxeduel.zip",
+      "label": "Golden Axe - The Duel (JUETL 950117 V1.000)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/kronos_libretro.so",
+      "core_name": "Sega - Saturn/ST-V (Kronos)",
+      "crc32": "7DCF5CE5|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/segacd/segacd_games/Sol-Feace (Japan).chd",
+      "label": "Sol-Feace (Japan)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "T-32024|serial",
+      "db_name": "Sega - Mega-CD - Sega CD.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/segacd/segacd_games/Silpheed (USA).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/segacd/segacd_games/A-Rank Thunder - Tanjou-hen (Japan).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/segacd/segacd_games/3 Ninjas Kick Back (USA).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/segacd/segacd_unreleased/Penn and Tellers Smoke and Mirrors (Apr 30, 1995 prototype) (1).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_mods/Final Fantasy Tactics_Complete v2.0.chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_mods/Breath of Fire 4_Uncensored v1.12a.chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Castlevania SotN_Improvement Hack v1.0.chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Patlabor - The Game - Taikenban Ver. 1.0 (Japan) (Demo).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Tomb Raider (Aug 3, 1996 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Gran Turismo (Jul 29, 1997 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Gran Turismo (Aug 2, 1997 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Street Fighter Alpha 2 (Jun 7, 1996 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Driver (Feb 3, 1999 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Crash Team Racing (Aug 14, 1999 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Crash Bandicoot 2 Cortex Strikes Back (Jun 15, 1997 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Downloads/psx_unreleased/Chrono Cross (Mar 8, 2000 prototype).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/psx_unreleased/Resident Evil 1.5/original unaltered/Resident Evil 2 (November 6, 1996 Prototype) - Resident Evil 1.5.chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/psx_unreleased/Resident Evil 1.5/Resident Evil 1.5 (Magic Zombie Door) v25-01-2025/Resident Evil 1.5 (Magic Zombie Door) v25-01-2025.chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Super Mario 64_Monika Mode v3.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_mame/fzeroax.zip",
+      "label": "F-Zero AX (Rev E) (GDT-0004E)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mame_libretro.so",
+      "core_name": "Arcade (MAME)",
+      "crc32": "00000000|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/arcade/arcade_mame/fzeroaxm.zip",
+      "label": "F-Zero AX Monster Ride",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mame_libretro.so",
+      "core_name": "Arcade (MAME)",
+      "crc32": "00000000|crc",
+      "db_name": "MAME.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/doom/doom_doomshack/F-ZEROBETA.wad",
+      "label": "F-ZEROBETA",
+      "core_path": "/home/tuncay/.config/retroarch/cores/prboom_libretro.so",
+      "core_name": "Doom (PrBoom)",
+      "crc32": "00000000|crc",
+      "db_name": "DOOM - Doomshack.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_nointro/F-Zero - Project (World) (Aftermarket) (Unl).gb",
+      "label": "F-Zero - Project (World) (Aftermarket) (Unl)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "4C707059|crc",
+      "db_name": "Nintendo - Game Boy.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_translations/F-Zero X - Expansion Kit (Japan) (64DD) [Hack by Zoinkity v2] [T-En by LuigiBlood v2].z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64dd/n64dd_translations/F-Zero X - Expansion Kit (Japan) [T-En by LuigiBlood v2] [Req F-Zero X (USA) rom].ndd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/parallel_n64_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (ParaLLEl N64)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/BS F-Zero Grand Prix 2 (Japan) (MSU1) [Hack by Conn & Ice Man v1.0]/BS F-Zero Grand Prix 2 (Japan) (MSU1).sfc",
+      "label": "BS F-Zero Grand Prix 2 (Japan) (MSU1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - MSU1.lpl.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_msu1/F-Zero Deluxe (USA) (MSU1) [Hack by Conn & Cubear v11] [Hack by Guy Perfect & PowerPanda & Porthor v1.0]/F-Zero Deluxe (USA) (MSU1).sfc",
+      "label": "F-Zero Deluxe (USA) (MSU1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System - MSU1.lpl.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/BS F-Zero Grand Prix 2 - Practice (Japan) (6-7).bs",
+      "label": "BS F-Zero Grand Prix 2 - Practice (Japan) (6-7)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "B86DD6A2|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/BS F-Zero Grand Prix 2 - Practice (Japan) (12-6).bs",
+      "label": "BS F-Zero Grand Prix 2 - Practice (Japan) (12-6)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "57B1C3ED|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/BS F-Zero Grand Prix 2 - Practice (Japan) (10-23).bs",
+      "label": "BS F-Zero Grand Prix 2 - Practice (Japan) (10-23)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "14756B56|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/F-Zero (Japan) (7-10).bs",
+      "label": "F-Zero (Japan) (7-10)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "689130B5|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/BS F-Zero Grand Prix - Dai-2-shuu - Queen League (Japan) (SoundLink).bs",
+      "label": "BS F-Zero Grand Prix - Dai-2-shuu - Queen League (Japan) (SoundLink)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "D81B85D7|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/satellaview/satellaview_nointro/BS F-Zero Grand Prix - Dai-1-shuu - Knight League (Japan) (11-1) (SoundLink).bs",
+      "label": "BS F-Zero Grand Prix - Dai-1-shuu - Knight League (Japan) (11-1) (SoundLink)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "64A67AD5|crc",
+      "db_name": "Nintendo - Satellaview.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Castlevania 64_Camera Modification v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Castlevania 64_Camera Modification v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Mario Party 3_StarStruck v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Killer Instinct Gold_Secret character, options, and costumes unlocked v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Paper Mario_Toadette v1.3.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Paper Mario_Cooking Princess v1.0.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Tetrisphere_Lines mode and level select unlocked v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Diddy Kong Racing_Secret characters unlocked and all cheats v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Perfect Dark_Unlock Everything v1.0.z64",
+      "label": "Perfect Dark_Unlock Everything v1.0",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Nintendo 64 - Mods.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Super Mario 64_Uranium Mario 64 v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Super Mario 64_Uranium Mario 64 v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Super Mario 64_The Soul of Legends v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Nimpize Adventure v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_New Master Quest (Master Mode Edition) v2.9.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_New Master Quest (Normal Edition) v2.9.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/GQ-REV2-1.2-U.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Gold Quest v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Super Mario 64_Super Mario 74 - Ten Years After (Super Deluxe).z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Super Mario 64_Shotgun Mario 64 v1.0.5.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Shadow Edition Plus v1.0.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Sonic Edition Plus v2.2.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Peachs Ruby Lite v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Mario Odyssey 64 (beta).z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Mario Odyssey 64 (Physics Mod) v5.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Mario Odyssey 64 (Recreation) v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Island by Milu64 v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/SM64I_1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/SM64I_1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Island v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/n64_mods/Super Mario 64_IronMario 64 v1.1.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/Mario Kart 64_Chaos Blast v1.0.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Mario Kart 64_Randomizer v1.0.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Mario Kart 64_JP Audio v1.0.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Mario Kart 64_Amped Up v2.9A.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/saturn/saturn_translations/Lunar - Silver Star Story Complete (Japan) [T-En by Mr Conan v0.74] [req Video CD Card].chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_saturn_libretro.so",
+      "core_name": "Sega - Saturn (Beetle Saturn)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/saturn/saturn_games/Lunar - Silver Star Story Complete (Japan).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_saturn_libretro.so",
+      "core_name": "Sega - Saturn (Beetle Saturn)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Smash Bros_Smash Remix v1.5.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Mario Kart 64_Death Race (CPUs Use Human Items) v2.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Mario Kart 64_Death Race v2.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Low Poly Promo Models (Luigi) v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Low Poly Promo Models (Mario) v1.1.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Super Mario 64_Marios Nightmare 64 v1.1-EN.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Marios Nightmare 64 v1.1-EN.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Super Mario 64_Last Impact v1.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Last Impact v1.2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Lugs Delightful Dioramas (EN) v1.02 + Console v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_Super Mario Star Road vFinal + Enhanced Console Port v1.0-2023.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64_The Junuary Project v3.4.14.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Super Mario 64 Shindou (J)_Improvement v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods_glide/Perfect Dark_GoldenEye X 5e.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Perfect Dark_GoldenEye X 5e.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/GoldenEye_X v5d.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Sunken Tower - Abandoned Archives v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Chaos Mod v1.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Spaceworld 97 Beta Experience vRev2.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Indigo Chapter 2 v0.3.16.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Indigo (Demo) v0.1.10.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Crystal Clocks v2.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Time Lost v1.02.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT Master Quest (E)_Petries Challenge v1.3.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/n64/n64_mods/Zelda OoT_Child Quest v3.0.0.z64",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mupen64plus_next_libretro.so",
+      "core_name": "Nintendo - Nintendo 64 (Mupen64Plus-Next)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_games/Rapid Reload (Europe).chd",
+      "label": "Rapid Reload (Europe)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "SCES-00004|serial",
+      "db_name": "Sony - PlayStation.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_games/Final Fantasy VIII (Germany) (Disc 1).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": "Sony - PlayStation"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_games/Final Fantasy VIII (USA) (Disc 1).chd",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "",
+      "db_name": "Sony - PlayStation"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/gb/gb_mods/Super Mario Land_Super Mario Lost Land v1.1.gb",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/sameboy_libretro.so",
+      "core_name": "Nintendo - Game Boy / Color (SameBoy)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_games/Final Fantasy VII (USA) (Disc 1).chd",
+      "label": "Final Fantasy VII (USA) (Disc 1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "SCUS-94163-0|serial",
+      "db_name": "Sony - PlayStation.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/psx/psx_games/Final Fantasy VII (Germany) (Disc 1).chd",
+      "label": "Final Fantasy VII (Germany) (Disc 1)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/mednafen_psx_hw_libretro.so",
+      "core_name": "Sony - PlayStation (Beetle PSX HW)",
+      "crc32": "2A281299|crc",
+      "db_name": "Sony - PlayStation.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/megadrive_homebrew/Original-roms/Castlevania Sotn Xmas 2023 Demo (stable but with fewer enemies) v2023-12-24.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/megadrive_homebrew/Original-roms/Starfox Demo v2022-10-30.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/roms_to_backup/megadrive_homebrew/Original-roms/Starfox Demo (New Hint) v2014.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/F-Zero (Europe).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Street Fighter II (Europe).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": "Nintendo - Super Nintendo Entertainment System|Nintendo - Sufami Turbo|Nintendo - Satellaview"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Street Fighter II (USA).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Super Street Fighter II (USA).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Super Street Fighter II (Europe).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": "Nintendo - Super Nintendo Entertainment System|Nintendo - Sufami Turbo|Nintendo - Satellaview"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/240p Test Suite (World) (v1.061) (PAL) (Program) (Aftermarket) (Unl).sfc",
+      "label": "240p Test Suite (World) (v1.061) (PAL) (Program) (Aftermarket) (Unl)",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "00000000|crc",
+      "db_name": "Nintendo - Super Nintendo Entertainment System.lpl"
+    },
+    {
+      "path": "/home/tuncay/Emulation/Roms/snes/snes_nointro/Super Mario Kart (Europe).sfc",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/bsnes-jg_libretro.so",
+      "core_name": "Nintendo - SNES / SFC (bsnes-jg)",
+      "crc32": "",
+      "db_name": "Nintendo - Super Nintendo Entertainment System|Nintendo - Sufami Turbo|Nintendo - Satellaview"
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/g-zero_main_newbeta3b_5cars.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/starfox_3d_new_hint_DMA.md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/tuncay/Emulation/New/Downloads/romhacks/work/sfx_gen_starfox_demo (2022-10-30).md",
+      "label": "",
+      "core_path": "/home/tuncay/.config/retroarch/cores/genesis_plus_gx_libretro.so",
+      "core_name": "Sega - MS/GG/MD/CD (Genesis Plus GX)",
+      "crc32": "",
+      "db_name": ""
+    }
+  ]
+}

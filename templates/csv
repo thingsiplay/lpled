@@ -1,0 +1,4 @@
+"path","label","core_path","core_name","crc32","db_name"
+{items}
+"{path}","{label}","{core_path}","{core_name}","{crc32}","{db_name}"
+{/items}
